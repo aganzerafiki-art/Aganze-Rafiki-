@@ -1,2 +1,2 @@
-# Aganze-Rafiki-
-Webmaster in Africa 
+# Aganze Rafiki
+Web in Africa 
